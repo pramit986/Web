@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will you be mine? 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div class="background-lilies"></div>
+    <div class="big-lily">🪷</div>
+    <div class="big-lily second">🪷</div>
+    <div class="hearts-container" id="hearts-container"></div>
+    
+    <div class="sound-toggle" id="sound-toggle">
+        🔊
+    </div>
+
+    <audio id="bg-music" loop>
+        <source src="Sun-Mere-Humsafar.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="success-sound">
+        <!-- A placeholder for success sound -->
+    </audio>
+
+    <div class="container" id="main-container">
+        <h1 id="question">Will you be mine? 💖</h1>
+        <div class="character-container">
+            <!-- Using a cute cat GIF as the default -->
+            <img id="character" src="https://media.tenor.com/ef3B330PtaAAAAAj/cute-cat.gif" alt="Cute character">
+        </div>
+        <div class="buttons-container" id="buttons-container">
+            <button id="yes-btn" class="btn yes-btn">YES</button>
+            <button id="no-btn" class="btn no-btn">NO</button>
+        </div>
+    </div>
+
+    <!-- Dancing Cats -->
+    <img src="https://media.tenor.com/v19G_DkC6YQAAAAj/dancing-cat.gif" alt="Dancing Cat Left" class="dancing-cat cat-left">
+    <img src="https://media.tenor.com/v19G_DkC6YQAAAAj/dancing-cat.gif" alt="Dancing Cat Right" class="dancing-cat cat-right">
+
+    <script src="script.js"></script>
+</body>
+</html>
